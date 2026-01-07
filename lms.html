@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>INFERIX LMS</title>
+    <link rel="stylesheet" href="lms.css">
+</head>
+<body>
+
+<div class="mainbar">
+    <div class="brand">INFERIX</div>
+</div>
+
+<div class="layout">
+
+    <div class="sidebar">
+        <div class="menu">
+            <button class="menu-btn active-btn" data-target="lectures">Lectures</button>
+            <button class="menu-btn" data-target="assignments">Assignments</button>
+            <button class="menu-btn" data-target="foundation">Foundation</button>
+            <button class="menu-btn" data-target="projects">Projects</button>
+            <button class="menu-btn" data-target="notes">Notes</button>
+            <button class="menu-btn" data-target="datasets">Datasets</button>
+            <button class="menu-btn" data-target="models">Example Models</button>
+        </div>
+
+        <div class="sidebar-bottom">
+            <button class="menu-btn" data-target="Announcements">Announcements</button>
+            <button class="menu-btn" data-target="support">Support Ticket</button>
+            <button class="menu-btn logout">Log Out</button>
+        </div>
+    </div>
+
+    <div class="rightpanel">
+        <div id="lectures" class="content-box active">
+            <h3>Lectures</h3>
+            <p>all lectures are here.</p>
+        </div>
+
+        <div id="assignments" class="content-box">
+            <h3>Assignments</h3>
+            <p>Practice questions and tasks are here.</p>
+        </div>
+        <div id="foundation" class="content-box">
+            <h3>Foundation</h3>
+            <p>basic maths and python for ml are here</p>
+        </div>
+
+        <div id="projects" class="content-box">
+            <h3>Projects</h3>
+            <p>End-to-end ML projects.</p>
+        </div>
+
+        <div id="notes" class="content-box">
+            <h3>Notes</h3>
+            <p>all lectures notes are here.</p>
+        </div>
+
+        <div id="datasets" class="content-box">
+            <h3>Datasets</h3>
+            <p>Datasets for practice and building models.</p>
+        </div>
+
+        <div id="models" class="content-box">
+            <h3>Example Models</h3>
+            <p>Pre-built ML model samples.</p>
+        </div>
+        <div id="Announcements" class="content-box">
+            <h3>Announcements</h3>
+            <p>All the notifications regarding your course</p>
+        </div>
+
+        <div id="support" class="content-box">
+            <h3>Support Ticket</h3>
+            <p>Raise your issues here.</p>
+        </div>
+    </div>
+
+</div>
+
+<script src="lms.js"></script>
+</body>
+</html>
