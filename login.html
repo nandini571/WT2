@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | INFERIX</title>
+     
+    <style>
+        * {
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: #f4f6fb;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .login-container {
+            background-color: white;
+            width: 380px;
+            padding: 40px;
+            border-radius: 14px;
+            box-shadow: 0 8px 22px rgba(0,0,0,0.08);
+        }
+
+        .login-container h2 {
+            text-align: center;
+            color: #020220;
+            margin-bottom: 10px;
+        }
+
+        .login-container p {
+            text-align: center;
+            font-size: 14px;
+            color: #555;
+            margin-bottom: 30px;
+        }
+
+        .form-group {
+            margin-bottom: 18px;
+        }
+
+        .form-group label {
+            display: block;
+            font-size: 14px;
+            margin-bottom: 6px;
+            color: #333;
+        }
+
+        .form-group input {
+            width: 100%;
+            padding: 12px;
+            border-radius: 8px;
+            border: 1px solid #ccc;
+            font-size: 14px;
+        }
+
+        .form-group input:focus {
+            outline: none;
+            border-color: green;
+        }
+
+        .login-btn {
+            width: 100%;
+            padding: 12px;
+            background-color: green;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .login-btn:hover {
+            background-color: darkgreen;
+        }
+
+        .extra-links {
+            text-align: center;
+            margin-top: 18px;
+            font-size: 14px;
+        }
+
+        .extra-links a {
+            color: green;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .extra-links a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="login-container">
+    <h2>Welcome</h2>
+    <p>Login to continue learning with INFERIX</p>
+
+    <form>
+        <div class="form-group">
+            <label>Email</label>
+            <input type="text" placeholder="Enter your email" id="email">
+        </div>
+
+        <div class="form-group">
+            <label>Password</label>
+            <input type="password" placeholder="Enter your password" id="password">
+        </div>
+
+        <button class="login-btn" id="login">Login</button>
+    </form>
+
+    <div class="extra-links">
+        <p>Don’t have an account? <a href="signin.html" id="sign">Sign up</a></p>
+    </div>
+</div>
+<script src="login.js"></script>
+</body>
+</html>

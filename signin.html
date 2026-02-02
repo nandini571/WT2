@@ -1,0 +1,122 @@
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Sign in | INFERIX</title>
+            <style>
+                *{
+                    box-sizing: border-box;
+                    font-family: Arial, Helvetica, sans-serif;
+                    margin: 0;
+                    padding: 0;
+                }
+                body{
+                    background-color:#f4f6fb;
+                    align-items: center;
+                    justify-self: center;
+                    display: flex;
+                    min-height: 100vh;
+                }
+
+                .sform{
+                     background-color: white;
+                     width: 380px;
+                     padding: 40px;
+                     border-radius: 14px;
+                     box-shadow: 0 8px 22px rgba(0,0,0,0.08);
+                    }
+                .sform h2{
+                    text-align: center;
+                    color: black;
+                    margin-bottom: 10px;
+                }
+                .formele{
+                    margin-bottom: 18px;
+                     }
+                .formele label{
+                    display: block;
+                    font-size: 14px;
+                    margin-bottom: 6px;
+                    color: #333;
+                    }
+                .formele input {
+                    width: 100%;
+                    padding: 12px;
+                    border-radius: 8px;
+                    border: 1px solid #ccc;
+                    font-size: 14px;
+                    }
+
+                .formele input:focus {
+                     outline: none;
+                     border-color: green;
+                 }
+                .bb {
+                     width: 40%;
+                     padding: 12px;
+                     background-color: green;
+                     color: white;
+                     border: none;
+                     border-radius: 8px;
+                    font-size: 16px;
+                    font-weight: bold;
+                    cursor: pointer;
+                    transition: 0.3s;
+                    margin-left: 75px;
+                    }
+                
+
+
+
+
+
+
+
+
+            </style>
+
+
+
+
+
+
+
+
+    </head>
+    <body>
+        <div class="sform">
+            <h2>Sign in</h2>
+            <form>
+                    <div class="formele">
+                        <label>Username</label>
+                        <input type="text" placeholder="enter your name" id="username">
+                    </div>
+                    <div class="formele">
+                        <label>email</label>
+                        <input type="text" placeholder="enter your mail" id="email"  >
+                    </div>
+                    <div class="formele">
+                        <label>password</label>
+                        <input type="password" placeholder="enter your password" id="password">
+                    </div>
+                    <button class="bb" id="sub">sign in</button>
+            </form>
+        </div>
+       <script>
+        document.getElementById("sub").addEventListener("click", function () {
+         event.preventDefault();
+
+    let username = document.getElementById("username").value;
+    let email = document.getElementById("email").value;
+    let password = document.getElementById("password").value;
+
+    if (username !== "" && email !== "" && password !== "") {
+        window.location.href = "lms.html";
+    } else {
+        alert("Please fill all the details");
+    }
+});
+</script>
+
+    </body>
+</html>
