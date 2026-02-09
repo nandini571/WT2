@@ -41,9 +41,9 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
         $stmt->bind_param("sss", $username, $email, $password);
 
         if ($stmt->execute()) {
-            echo "<p>✅ Registration successful!</p>";
+            echo "<p> Registration successful!</p>";
         } else {
-            echo "<p>❌ Execute error: " . $stmt->error . "</p>";
+            echo "<p> Execute error: " . $stmt->error . "</p>";
         }
 
         $stmt->close();

@@ -1,0 +1,108 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+.mainbar {
+    height: 85px;
+    background-color:white;
+    color: rgb(49, 2, 64);
+    padding: 0 40px;
+    box-shadow: 0.5px rgb(245, 242, 242);
+    border-radius: 0.5px;
+}
+
+.brand {
+    font-size: 26px;
+    background-color: white;
+    font-weight: bold;
+    margin-top: 30px;
+}
+
+.main-links {
+    display: flex;
+    gap: 30px;
+    font-size: 14px;
+    color: #cfcfff;
+}
+
+.layout {
+    display: flex;
+    height: 100vh;
+}
+
+.sidebar {
+    width: 240px;
+    background-color: #fbf4ff;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.menu {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.sidebar-bottom {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.menu-btn {
+    background: white;
+    border: none;
+    padding: 14px 18px;
+    text-align: left;
+    font-size: 15px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.menu-btn:hover {
+    background-color: #e3e6ff;
+}
+
+.active-btn {
+    background-color: rgb(200, 200, 221);
+    color: white;
+}
+
+.logout {
+    background-color: #d98aef;
+    color: #060606;
+}
+
+.rightpanel{
+    flex: 1;
+    padding: 40px;
+    background-color: #fafafa;
+}
+
+.content-box {
+    display: none;
+    background: white;
+    padding: 30px;
+    border-radius: 14px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+}
+
+.content-box.active {
+    display: block;
+}
+
+.content-box h3 {
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.content-box p {
+    font-size: 15px;
+    color: #555;
+}
